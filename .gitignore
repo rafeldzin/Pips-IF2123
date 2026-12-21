@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+output30*/
+output30*.zip
+reimport/
